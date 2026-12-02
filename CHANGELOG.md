@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.1](https://github.com/shigechika/netdiag-mcp/compare/v0.10.0...v0.10.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* sync the smoke-test engine ([#39](https://github.com/shigechika/netdiag-mcp/issues/39)) ([f1a6541](https://github.com/shigechika/netdiag-mcp/commit/f1a6541173eaadc9cabc90988c6506579e989914))
+
 ## [0.10.0](https://github.com/shigechika/netdiag-mcp/compare/v0.9.0...v0.10.0) (2026-11-27)
 
 
